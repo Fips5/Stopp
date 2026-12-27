@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Stopp Norge - Venu 3",
+            "type": "monkeyc",
+            "request": "launch",
+            "device": "venu3"
+        },
+        {
+            "name": "Stopp Norge - Choose a watch",
+            "type": "monkeyc",
+            "request": "launch",
+            "device": "${command:GetTargetDevice}"
+        }
+    ]
+}

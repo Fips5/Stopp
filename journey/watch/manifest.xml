@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<iq:manifest version="3" xmlns:iq="http://www.garmin.com/xml/connectiq">
+    <iq:application id="16a409c9006748dfac52a9fb319e3170" type="watch-app" name="@Strings.JourneyAppName"
+        entry="JourneyApp" launcherIcon="@Drawables.AppIcon" minApiLevel="3.0.0">
+        <iq:products>
+            <iq:product id="venu2"/>
+            <iq:product id="venu2plus"/>
+        </iq:products>
+        <iq:permissions>
+            <iq:uses-permission id="Communications"/>
+            <iq:uses-permission id="Positioning"/>
+        </iq:permissions>
+        <iq:languages><iq:language>eng</iq:language></iq:languages>
+        <iq:barrels/>
+    </iq:application>
+</iq:manifest>

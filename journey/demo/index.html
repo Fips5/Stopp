@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Stopp Norge · Journey preview</title>
+  <link rel="stylesheet" href="journey.css">
+  <script src="journey.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="masthead">
+      <div class="wordmark"><img src="../../resources/drawables/icon.png" alt="" width="36" height="36"> Stopp Norge</div>
+      <a class="stable-link" href="../../demo/index.html">Departure demo <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <header class="intro">
+        <p class="eyebrow"><span></span> Trondheim sample journey</p>
+        <h1>Follow your journey</h1>
+        <p>Check when to board, where to get off, and which way to walk.</p>
+      </header>
+
+      <div class="workspace">
+        <section class="watch-card" aria-labelledby="watch-title">
+          <div class="watch-card-header">
+            <h2 id="watch-title">On your watch</h2>
+            <span class="sample-tag">Sample data</span>
+          </div>
+
+          <div class="watch">
+            <div class="strap"></div>
+            <div class="case">
+              <div class="screen" aria-live="polite" aria-atomic="true">
+                <p class="screen-stage" id="watch-stage"></p>
+                <span class="screen-symbol" id="watch-symbol" aria-hidden="true"></span>
+                <strong class="screen-main" id="watch-main"></strong>
+                <span class="screen-detail" id="watch-detail"></span>
+                <div class="screen-markers" id="watch-markers" aria-hidden="true"></div>
+                <p class="screen-footer" id="watch-footer"></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="watch-card-footer">
+            <div class="watch-clock">
+              <span class="clock-icon" aria-hidden="true">◷</span>
+              <span>Sample clock</span>
+              <time id="clock-value"></time>
+            </div>
+            <button class="advance" id="advance" type="button"></button>
+          </div>
+        </section>
+
+        <section class="journey-card" aria-labelledby="journey-title">
+          <h2 id="journey-title">Your trip</h2>
+          <div class="journey-summary">
+            <div>
+              <p class="journey-heading"><span class="line-number" id="route-line"></span><span id="journey-direction"></span></p>
+              <p class="destination" id="journey-destination"></p>
+            </div>
+            <div class="arrival-time"><span>Arrive</span><time id="summary-eta"></time></div>
+          </div>
+
+          <nav class="stage-buttons" aria-label="Preview a journey stage">
+            <button type="button" data-stage="waiting">Waiting</button>
+            <button type="button" data-stage="riding">On the bus</button>
+            <button type="button" data-stage="walking">Walking</button>
+            <button type="button" data-stage="arrived">Arrived</button>
+          </nav>
+
+          <div class="current-step">
+            <span class="current-symbol" id="step-symbol" aria-hidden="true"></span>
+            <div>
+              <h3 id="step-title"></h3>
+              <p id="step-detail"></p>
+            </div>
+          </div>
+
+          <div class="route-plan">
+            <h3 id="plan-title"></h3>
+            <span id="plan-detail"></span>
+            <ol class="route-steps" id="route-steps" aria-labelledby="plan-title"></ol>
+          </div>
+
+          <div class="actions">
+            <button class="reset" id="reset" type="button">Reset</button>
+            <a id="maps-route" href="https://www.google.com/maps/dir/?api=1&amp;origin=Prinsens+gate%2C+Trondheim&amp;destination=Moholt+studentby%2C+Trondheim&amp;travelmode=transit" target="_blank" rel="noopener noreferrer">Open in Google Maps <span aria-hidden="true">↗</span></a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">This offline preview uses sample times and walking directions. Google Maps opens separately with the same start and destination; Stopp Journey keeps showing its Entur trip on the watch.</footer>
+  </div>
+</body>
+</html>
