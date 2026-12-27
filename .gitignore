@@ -1,0 +1,7 @@
+.local/
+.vscode/settings.json
+bin/
+*.prg
+*.iq
+*.der
+*.pem
